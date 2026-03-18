@@ -745,8 +745,9 @@ textarea{
   margin: 62px auto 20px;
 }
 .liftmaster{
-  height: 29px;
+  height: 38px !important;
 }
+
 
 .menu{
   display: none;

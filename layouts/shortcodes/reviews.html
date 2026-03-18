@@ -1,7 +1,9 @@
 
 <div class="reviews-parent">
 
-  {{ $reviews := getJSON "/data/reviews.json"}}
+  {{/* 1. Get the file resource */}}
+  {{ $resource := resources.Get "reviews.json" }}
+  {{ $reviews := $resource | transform.Unmarshal}}
    <div class="reviews-slider disable-scrollbars">
 
 
